@@ -1,4 +1,5 @@
-﻿expenses = []
+
+expenses = []
 
 def add_expense():
     description = input("Expense description: ")
@@ -46,7 +47,7 @@ def show_average():
 
 def main():
     while True:
-        print("\n=== EXPENSE TRACKER ===")
+        print("\n===== SMART EXPENSE TRACKER =====")
         print("1. Add an expense")
         print("2. Show expenses")
         print("3. Show total")
