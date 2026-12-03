@@ -1,4 +1,4 @@
-
+﻿
 expenses = []
 
 def add_expense():
@@ -47,7 +47,7 @@ def show_average():
 
 def main():
     while True:
-        print("\n===== SMART EXPENSE TRACKER =====")
+        print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
         print("1. Add an expense")
         print("2. Show expenses")
         print("3. Show total")
